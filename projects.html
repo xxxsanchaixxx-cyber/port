@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | Portfolio นภัสสร ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;600;700&display=swap" rel="stylesheet">
+<style>body{font-family:'Noto Sans Thai',sans-serif}</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-[#0f2a4a] shadow">
+ <div class="max-w-6xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+  <a href="index.html" class="text-white font-bold text-lg">นภัสสร <span class="text-amber-300">Portfolio</span></a>
+  <nav class="flex flex-wrap"><a href="index.html" class="px-3 py-2 text-sm text-white/80 hover:text-white">หน้าแรก</a><a href="about.html" class="px-3 py-2 text-sm text-white/80 hover:text-white">ประวัติส่วนตัว</a><a href="projects.html" class="px-3 py-2 text-sm text-amber-300 border-b-2 border-amber-300 font-semibold">ผลงาน</a><a href="activities.html" class="px-3 py-2 text-sm text-white/80 hover:text-white">กิจกรรมและเกียรติบัตร</a><a href="contact.html" class="px-3 py-2 text-sm text-white/80 hover:text-white">ติดต่อ</a></nav>
+ </div>
+</header>
+<main>
+<section class="max-w-6xl mx-auto px-4 py-12">
+ <h1 class="text-3xl font-bold text-[#0f2a4a]">ผลงานและโครงงาน</h1><div class="h-1 w-16 bg-amber-400 mt-2 mb-6"></div>
+ <div class="flex flex-wrap gap-2 mb-8">
+  <button data-f="all" class="flt px-4 py-2 rounded-full text-sm bg-[#0f2a4a] text-white">ทั้งหมด</button>
+  <button data-f="acad" class="flt px-4 py-2 rounded-full text-sm bg-white border">วิชาการ</button>
+  <button data-f="act" class="flt px-4 py-2 rounded-full text-sm bg-white border">กิจกรรม/สร้างสรรค์</button>
+ </div>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="acad" data-title="โครงงานวิทย์: เครื่องกรองน้ำจากกากกาแฟ" data-desc="พัฒนาเครื่องกรองน้ำต้นทุนต่ำจากกากกาแฟเหลือใช้ ทดสอบประสิทธิภาพกำจัดโลหะหนัก ได้รางวัลชนะเลิศระดับจังหวัด" data-img="https://images.unsplash.com/photo-1532094349884?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project1.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1532094349884?auto=format&fit=crop&w=600&q=80" alt="โครงงานวิทย์: เครื่องกรองน้ำจากกากกาแฟ" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">วิทยาศาสตร์</span><h3 class="font-bold mt-1 flex-1">โครงงานวิทย์: เครื่องกรองน้ำจากกากกาแฟ</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="acad" data-title="แอปพลิเคชันบริหารเวลาสำหรับนักเรียน" data-desc="ออกแบบและเขียนแอปด้วย JavaScript ช่วยวางแผนการอ่านหนังสือ มีผู้ทดลองใช้งานจริงกว่า 50 คน" data-img="https://images.unsplash.com/photo-1498050108023?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project2.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1498050108023?auto=format&fit=crop&w=600&q=80" alt="แอปพลิเคชันบริหารเวลาสำหรับนักเรียน" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">เทคโนโลยี</span><h3 class="font-bold mt-1 flex-1">แอปพลิเคชันบริหารเวลาสำหรับนักเรียน</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="acad" data-title="งานวิจัยพฤติกรรมการอ่านของวัยรุ่น" data-desc="สำรวจนักเรียน 300 คน วิเคราะห์ข้อมูลด้วยสถิติเชิงพรรณนา นำเสนอในงานวิชาการระดับโรงเรียน" data-img="https://images.unsplash.com/photo-1456513080510?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project3.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1456513080510?auto=format&fit=crop&w=600&q=80" alt="งานวิจัยพฤติกรรมการอ่านของวัยรุ่น" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">วิชาการ</span><h3 class="font-bold mt-1 flex-1">งานวิจัยพฤติกรรมการอ่านของวัยรุ่น</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="act" data-title="แคมเปญห้องสมุดเคลื่อนที่" data-desc="ระดมหนังสือกว่า 500 เล่ม จัดกิจกรรมอ่านนิทานให้น้องในชุมชน" data-img="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 4: images/project4.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=600&q=80" alt="แคมเปญห้องสมุดเคลื่อนที่" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">กิจกรรม</span><h3 class="font-bold mt-1 flex-1">แคมเปญห้องสมุดเคลื่อนที่</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="act" data-title="ชมรมโต้วาทีภาษาไทย" data-desc="ผู้ก่อตั้งและหัวหน้าชมรม ฝึกทักษะการพูดและการคิดเชิงวิพากษ์ ส่งทีมแข่งขันระดับเขต" data-img="https://images.unsplash.com/photo-1523240795612?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 5: images/project5.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1523240795612?auto=format&fit=crop&w=600&q=80" alt="ชมรมโต้วาทีภาษาไทย" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">สร้างสรรค์</span><h3 class="font-bold mt-1 flex-1">ชมรมโต้วาทีภาษาไทย</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article><article class="card bg-white rounded-xl shadow overflow-hidden flex flex-col" data-cat="act" data-title="ออกแบบโปสเตอร์รณรงค์สุขภาพจิต" data-desc="ออกแบบสื่อรณรงค์เรื่องสุขภาพจิตวัยรุ่น ติดตั้งในโรงเรียนและเผยแพร่ออนไลน์" data-img="https://images.unsplash.com/photo-1488190211105?auto=format&fit=crop&w=1400&q=80">
+ <!-- เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 6: images/project6.jpg (รูปใหญ่ใน Modal ใช้ data-img ด้านบน ให้เปลี่ยนเป็นพาธเดียวกัน) -->
+ <img src="https://images.unsplash.com/photo-1488190211105?auto=format&fit=crop&w=600&q=80" alt="ออกแบบโปสเตอร์รณรงค์สุขภาพจิต" class="aspect-video w-full object-cover">
+ <div class="p-4 flex flex-col flex-1"><span class="text-xs text-amber-600 font-semibold">สร้างสรรค์</span><h3 class="font-bold mt-1 flex-1">ออกแบบโปสเตอร์รณรงค์สุขภาพจิต</h3>
+ <button class="open mt-4 bg-[#0f2a4a] text-white text-sm py-2 rounded-lg hover:bg-[#1e4d8c]">ดูรายละเอียด</button></div></article></div>
+</section>
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+ <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-auto relative">
+  <button id="mx" class="absolute top-2 right-3 text-3xl text-white drop-shadow">&times;</button>
+  <img id="mi" src="" alt="" class="aspect-video w-full object-cover rounded-t-2xl">
+  <div class="p-6"><h3 id="mt" class="text-xl font-bold text-[#0f2a4a]"></h3><p id="md" class="mt-3 text-slate-700 leading-relaxed"></p></div>
+ </div>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-[#0f2a4a] text-white/80 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 grid sm:grid-cols-3 gap-6 text-sm">
+  <div><p class="font-bold text-white mb-1">นภัสสร ใจดี</p><p>นักเรียนชั้น ม.6 โรงเรียนสาธิตตัวอย่างวิทยา<br>เป้าหมาย: คณะวิศวกรรมศาสตร์ สาขาคอมพิวเตอร์</p></div>
+  <div><p class="font-bold text-white mb-1">เมนู</p><a class="block hover:text-amber-300" href="index.html">หน้าแรก</a><a class="block hover:text-amber-300" href="about.html">ประวัติส่วนตัว</a><a class="block hover:text-amber-300" href="projects.html">ผลงาน</a><a class="block hover:text-amber-300" href="activities.html">กิจกรรมและเกียรติบัตร</a><a class="block hover:text-amber-300" href="contact.html">ติดต่อ</a></div>
+  <div><p class="font-bold text-white mb-1">ติดต่อ</p><p>naphatsorn@example.com<br>081-234-5678</p></div>
+ </div>
+ <p class="text-center text-xs py-3 bg-black/20">© 2026 นภัสสร ใจดี | Portfolio สำหรับ TCAS รอบ 1</p>
+</footer>
+<script>
+// รูปที่โหลดไม่ได้ จะแสดงภาพสำรองแทนรูปแตก
+const FB="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='600'><rect width='100%' height='100%' fill='%23cbd5e1'/><text x='50%' y='50%' text-anchor='middle' fill='%23475569' font-size='36'>Image</text></svg>";
+document.querySelectorAll('img').forEach(i=>{const f=()=>{i.src=FB};i.addEventListener('error',f,{once:true});if(i.complete&&i.naturalWidth===0)f();});
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+all('.flt').forEach(b=>b.onclick=()=>{all('.flt').forEach(x=>x.className='flt px-4 py-2 rounded-full text-sm bg-white border');b.className='flt px-4 py-2 rounded-full text-sm bg-[#0f2a4a] text-white';
+ all('.card').forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none')});
+all('.open').forEach(b=>b.onclick=()=>{const c=b.closest('.card');$('#mi').src=c.dataset.img;$('#mt').textContent=c.dataset.title;$('#md').textContent=c.dataset.desc;$('#modal').classList.remove('hidden')});
+const close=()=>$('#modal').classList.add('hidden');$('#mx').onclick=close;$('#modal').onclick=e=>{if(e.target.id==='modal')close()};document.onkeydown=e=>{if(e.key==='Escape')close()};
+</script>
+</body>
+</html>
